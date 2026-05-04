@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Search existing issues
+    url: https://github.com/orgs/ruhwa-innovation-labs/discussions
+    about: Search across Ruhwa Innovation Labs repositories before filing a new issue.
+  - name: Confidential reports
+    url: https://github.com/ruhwa-innovation-labs/.github/blob/main/SECURITY.md
+    about: For security vulnerabilities or other confidential reports, follow our security policy.
+  - name: Discussions
+    url: https://github.com/orgs/ruhwa-innovation-labs/discussions
+    about: Ask questions, share ideas, and chat with the RIL community.
+  - name: Organization homepage
+    url: https://github.com/ruhwa-innovation-labs
+    about: Browse all Ruhwa Innovation Labs (RIL) projects.
